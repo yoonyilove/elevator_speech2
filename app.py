@@ -244,21 +244,17 @@ def fit_wrapped_text(draw: ImageDraw.ImageDraw, text: str, font_path_size: int, 
 
 def create_lock_screen_image(segments: dict) -> Path:
     width, height = 1290, 2769
-    image = Image.new("RGB", (width, height), color=(7, 18, 33))
+    image = Image.new("RGB", (width, height), color=(32, 35, 40))
     draw = ImageDraw.Draw(image)
 
-    title_font = get_font(92, bold=True)
     label_font = get_font(44, bold=True)
     footer_font = get_font(30)
 
     margin_x = 108
-    top = 170
-    section_gap = 110
+    top = int(height * 0.30)
+    section_gap = 96
     line_gap = 20
     text_width = width - (margin_x * 2)
-
-    draw.text((margin_x, top), APP_NAME, font=title_font, fill=(255, 255, 255))
-    top += 180
 
     sections = [
         ("WOW", segments["wow"]),
