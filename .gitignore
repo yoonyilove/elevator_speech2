@@ -4,3 +4,5 @@ __pycache__/
 .venv/
 data/generated/images/
 data/generated/elevator_speeches.xlsx
+
+.DS_Store
