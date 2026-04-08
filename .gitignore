@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 .venv/
+.tools/
 data/generated/images/
 data/generated/elevator_speeches.xlsx
 
